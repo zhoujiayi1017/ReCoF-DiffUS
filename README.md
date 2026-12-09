@@ -10,7 +10,7 @@ Paper: https://openreview.net/forum?id=Mprv2JV9x6
 
 *Overview of ReCoF-DiffUS. (a) Mask-conditioned inputs. (b) Hierarchical observation-conditioned U-Net with nine RG-FRA modules. (c) RG-FRA applies mask-conditioned spatial gains to Haar-derived bands before residual feature fusion.*
 
-This repository provides the implementation of the core modules described in the paper. Data, model weights, and the data loading, training, and evaluation pipelines are not included.
+This repository provides the implementation of the core modules described in the paper for review. The complete training and evaluation code will be released upon acceptance.
 
 ## Code
 
