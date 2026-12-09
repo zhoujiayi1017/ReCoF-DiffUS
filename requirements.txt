@@ -1,0 +1,5 @@
+torch
+numpy
+# Optional: if installed, used for the Haar transform in RG-FRA; otherwise a
+# built-in implementation is used (the two order the detail bands differently).
+pytorch_wavelets

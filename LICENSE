@@ -1,0 +1,23 @@
+Copyright (c) 2026 The ReCoF-DiffUS Authors. All rights reserved.
+
+This repository accompanies the MIDL 2027 submission "ReCoF-DiffUS:
+Reliability-Conditioned Frequency-Adaptive Diffusion for Structure-Preserving
+Ultrasound Inpainting" and is provided solely for the peer review of that
+submission.
+
+Permission is granted to the reviewers, area chairs, and program chairs of
+MIDL 2027 to view, download, and run this code solely for the purpose of
+evaluating the submission. No other right to use, copy, modify, merge,
+publish, distribute, sublicense, or sell this code, in whole or in part, is
+granted without prior written permission from the authors.
+
+Portions of this code are derived from openai/guided-diffusion
+(https://github.com/openai/guided-diffusion), Copyright (c) 2021 OpenAI.
+Those portions remain available under the MIT License reproduced in
+LICENSE-guided-diffusion. The restrictions above apply to the modifications
+and additions made by the ReCoF-DiffUS authors.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+THE USE OR OTHER DEALINGS IN THE SOFTWARE.
